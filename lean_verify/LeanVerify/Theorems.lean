@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms thomas_edison_ai_curve_price_nonzero
+#print axioms thomas_edison_ai_unauthorized_disburse_rejected
+#print axioms thomas_edison_ai_over_reserve_disburse_rejected
+#print axioms thomas_edison_ai_disburse_conserves_reserve
+end LeanVerify
